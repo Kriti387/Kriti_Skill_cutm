@@ -1,4 +1,4 @@
-public class FlyingOfficer_KRM {
+public class star3 {
     public static void main(String[] args) {
         int n = 4;
 
